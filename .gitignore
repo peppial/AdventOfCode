@@ -16,4 +16,5 @@ obj/
 Advent2023.sln.DotSettings.user
 .idea
 AdventOfCode.sln.DotSettings.user
+.vscode/launch.json
 AdventOfCode/.cursorrules
